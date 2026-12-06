@@ -1,0 +1,8 @@
+figure,assessment
+1,Not reproduced: paper describes smallness conditions but gives no numeric threshold or explicit surface criterion.
+2,Fig. 2 inset is digitized and compared; Method B does not reproduce it (large RMSE) and its equal-time result is cutoff-dependent. Main p-curves remain undigitized.
+3,"Not reproduced quantitatively: causal root branch is tracked, but the normalized equal-time momentum integral remains cutoff-dependent."
+4,"Not reproduced: clean BCS gap dependence is calculable, but impurity curves depend on unresolved branch/prescription."
+5,No QPT claim: convergence of concurrence derivatives and independent ground-state diagnostics not established.
+6,Clean baseline computed; impurity curves not validated quantitatively.
+7,"Infinite-Debye Eq. (A1) is explicit; collision times are unspecified and finite-Debye formulas are frequency-regime expressions, not an equal-time recipe."
